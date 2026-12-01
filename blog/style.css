@@ -569,6 +569,61 @@ a.trip-day-title:hover {
     border-color: #2c2c2c;
 }
 
+/* ========== FAVORITES POST ========== */
+.fave-item {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #e8e6e1;
+    align-items: flex-start;
+}
+
+.fave-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    color: #bbb;
+    letter-spacing: 0.08em;
+    min-width: 28px;
+    padding-top: 0.2rem;
+    flex-shrink: 0;
+}
+
+.fave-content {
+    flex: 1;
+}
+
+.fave-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c2c2c;
+    margin-bottom: 0.4rem;
+}
+
+.fave-note {
+    font-family: 'DM Sans', sans-serif;
+    color: #888;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+}
+
+.spotify-embed {
+    border-radius: 8px;
+    display: block;
+    margin-top: 0.5rem;
+}
+
+@media (max-width: 600px) {
+    .fave-item {
+        gap: 1rem;
+    }
+
+    .spotify-embed {
+        height: 80px;
+    }
+}
+
 /* ========== MORE / LINKS PAGE ========== */
 .more-grid {
     display: grid;
